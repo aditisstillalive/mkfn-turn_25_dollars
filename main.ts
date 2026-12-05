@@ -9,11 +9,13 @@
 // 60 black-and-white flyers at a library or print shop ~ $7. At $15 a wash, 10 washes = $150 gross.
 // Pass 2: the fallback now has a 24-hour trigger and changes channel (door-to-door plus Nextdoor),
 // not just the price, as the judge's fourth criterion asks what happens if the first attempt does not pay.
+// Review (agy): both channels start on day 1 and the $10 fallback is dropped, since it broke the
+// $15 x 10 = $150 target. Split: $19 supplies (bucket, wash soap, mitt, microfiber pack), $6 for 50 half-sheet flyers.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const PLAN =
-  "$18 buys bucket, car soap and microfiber towels, $7 prints 60 flyers; hand-wash neighbors' cars with their hose at $15, starting today: 10 washes = $150 by day 7. No bookings in 24h? Knock doors and post on Nextdoor at $10.";
+  "$19 buys bucket, wash soap, mitt, and microfiber pack; $6 prints 50 half-sheet flyers. Knock neighbors' doors today and post on Nextdoor: $15 hand-wash using their hose; 10 washes = $150 in 7 days.";
 
 const MAX_CHARS = 240;
 
